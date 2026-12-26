@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the formal proof and include its release URL."
+title: "Reconfiguring nets of convex polyhedra is PSPACE-complete"
+type: software
+authors:
+  - family-names: "Viglietta"
+    given-names: "Giovanni"
+repository-code: "https://github.com/viglietta/net-reconfiguration"
+url: "https://github.com/viglietta/net-reconfiguration/releases/tag/proof"
+abstract: >-
+  We prove that reconfiguring nets of a convex polyhedron with rational vertex
+  coordinates by exchanging one cut at a time is PSPACE-complete. The result
+  holds even for triangular faces, integer vertex coordinates and integer face
+  areas, with exactly two cuts in each net absent from the other. We also give
+  exact distances for families of nets and for a representation of constraint
+  logic by nets.
+keywords:
+  - convex polyhedra
+  - edge unfolding
+  - nets
+  - reconfiguration
+  - PSPACE-completeness
+  - Lean 4
